@@ -1,0 +1,30 @@
+{
+  "model": "X-PRO3",
+  "slug": "x-pro3",
+  "processor": "Unknown",
+  "file": "FWUP0021.DAT",
+  "version": "2.00",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "30ca22af2e1341c65d8f0637cc5e3ec675628cee8f517de0f1275bb5725c9f39",
+  "streams": [
+    {
+      "file": "stream_00_0x260274.bin",
+      "offsetHex": "0x260274",
+      "wordBits": 32,
+      "baseHex": "0xf21000",
+      "entryHex": "0x1162f14",
+      "gzName": "stream_00_0x260274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x580274.bin",
+      "offsetHex": "0x580274",
+      "wordBits": 32,
+      "baseHex": "0x1ce3000",
+      "entryHex": "0x1cf2588",
+      "gzName": "stream_01_0x580274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
